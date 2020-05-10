@@ -6,7 +6,7 @@
 
 ![Embed](https://sun9-9.userapi.com/c850608/v850608064/1667a2/xUFPp5z2Mv0.jpg)
 
-Нажмите на кнопку `Скопировать`
+Нажмите на кнопку `Копировать`
 
 ![Copy](https://sun9-34.userapi.com/c850608/v850608064/1667ac/s-Iv44LqlzU.jpg)
 
